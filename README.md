@@ -4,10 +4,10 @@ This deposit contains 120 time-cued segments of forearm surface electromyography
 
 | File                                                         | Recording source        | Role in this deposit | Repetitions per gesture | Action segments |
 | ------------------------------------------------------------ | ----------------------- | -------------------- | ----------------------- | --------------- |
-| `01_table6_format_36/session_01.npz`                | Session 01     | Adaptation grouping  | 1                       | 6               |
-| `01_table6_format_36/session_02.npz`                         | Session 02  | Evaluation grouping  | 5                       | 30              |
-| `02_additional_recordings_84/session_03.npz` | Session 03 | Reserve recordings   | 4                       | 24              |
-| `02_additional_recordings_84/session_04.npz`                 | Session 04 | Reserve recordings   | 10                      | 60              |
+| `session_01.npz`                | Session 01     | Adaptation grouping  | 1                       | 6               |
+| `session_02.npz`                         | Session 02  | Evaluation grouping  | 5                       | 30              |
+| `session_03.npz` | Session 03 | Reserve recordings   | 4                       | 24              |
+| `session_04.npz`                 | Session 04 | Reserve recordings   | 10                      | 60              |
 
 ## Table 6 protocol and reported result
 

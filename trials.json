@@ -28,7 +28,7 @@
     }
   },
   "recordings": {
-    "01_table6_format_36/session_01.npz": {
+    "session_01.npz": {
       "source_file": "session_02.npz",
       "source_sha256": "c47177f386907b0cd5c427577392b4098a0ba2fcc08154c802d3647c74b71468",
       "source_slice_start": 0,
@@ -95,7 +95,7 @@
       ],
       "role_in_repository_grouping": "adaptation grouping"
     },
-    "01_table6_format_36/session_02.npz": {
+    "session_02.npz": {
       "source_file": "session_01.npz",
       "source_sha256": "37f04ffc6063359438f61d6d25acabba0a35dc162de19b0c2b3a8aed8281195f",
       "source_slice_start": 0,
@@ -378,7 +378,7 @@
       ],
       "role_in_repository_grouping": "evaluation grouping"
     },
-    "02_additional_recordings_84/session_03.npz": {
+    "session_03.npz": {
       "source_file": "session_02.npz",
       "source_sha256": "c47177f386907b0cd5c427577392b4098a0ba2fcc08154c802d3647c74b71468",
       "source_slice_start": 32000,
@@ -607,7 +607,7 @@
       ],
       "role_in_repository_grouping": "reserve recordings"
     },
-    "02_additional_recordings_84/session_04.npz": {
+    "session_04.npz": {
       "source_file": "session_03.npz",
       "source_sha256": "e9dbb0da98b37b159eb8c30c2831c2283f3d69f16668442a27209c7528c7b053",
       "source_slice_start": 0,
