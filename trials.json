@@ -1,0 +1,1171 @@
+{
+  "sample_indexing": "zero-based; end_sample_exclusive is not included",
+  "label_codes": {
+    "0": "Rest",
+    "1": "Wrist extension",
+    "2": "Wrist flexion",
+    "3": "Ulnar deviation",
+    "4": "Radial deviation",
+    "5": "Fist clenching",
+    "6": "Hand opening"
+  },
+  "group_counts_by_label": {
+    "01_table6_format_36": {
+      "1": 6,
+      "2": 6,
+      "3": 6,
+      "4": 6,
+      "5": 6,
+      "6": 6
+    },
+    "02_additional_recordings_84": {
+      "1": 14,
+      "2": 14,
+      "3": 14,
+      "4": 14,
+      "5": 14,
+      "6": 14
+    }
+  },
+  "recordings": {
+    "01_table6_format_36/session_01.npz": {
+      "source_file": "session_02.npz",
+      "source_sha256": "c47177f386907b0cd5c427577392b4098a0ba2fcc08154c802d3647c74b71468",
+      "source_slice_start": 0,
+      "source_slice_end_exclusive": 32000,
+      "sha256": "4c9d719fcf304da1fee443d31245a42f933510d11b996be82b92447ea1f3477e",
+      "sample_count": 32000,
+      "channel_count": 8,
+      "sampling_rate_hz": 1000,
+      "trials": [
+        {
+          "label": 1,
+          "source_trial": 1,
+          "source_repetition": 1,
+          "start_sample": 2000,
+          "end_sample_exclusive": 5000,
+          "source_start_sample": 2000,
+          "source_end_sample_exclusive": 5000
+        },
+        {
+          "label": 2,
+          "source_trial": 2,
+          "source_repetition": 1,
+          "start_sample": 7000,
+          "end_sample_exclusive": 10000,
+          "source_start_sample": 7000,
+          "source_end_sample_exclusive": 10000
+        },
+        {
+          "label": 3,
+          "source_trial": 3,
+          "source_repetition": 1,
+          "start_sample": 12000,
+          "end_sample_exclusive": 15000,
+          "source_start_sample": 12000,
+          "source_end_sample_exclusive": 15000
+        },
+        {
+          "label": 4,
+          "source_trial": 4,
+          "source_repetition": 1,
+          "start_sample": 17000,
+          "end_sample_exclusive": 20000,
+          "source_start_sample": 17000,
+          "source_end_sample_exclusive": 20000
+        },
+        {
+          "label": 5,
+          "source_trial": 5,
+          "source_repetition": 1,
+          "start_sample": 22000,
+          "end_sample_exclusive": 25000,
+          "source_start_sample": 22000,
+          "source_end_sample_exclusive": 25000
+        },
+        {
+          "label": 6,
+          "source_trial": 6,
+          "source_repetition": 1,
+          "start_sample": 27000,
+          "end_sample_exclusive": 30000,
+          "source_start_sample": 27000,
+          "source_end_sample_exclusive": 30000
+        }
+      ],
+      "role_in_repository_grouping": "adaptation grouping"
+    },
+    "01_table6_format_36/session_02.npz": {
+      "source_file": "session_01.npz",
+      "source_sha256": "37f04ffc6063359438f61d6d25acabba0a35dc162de19b0c2b3a8aed8281195f",
+      "source_slice_start": 0,
+      "source_slice_end_exclusive": 152000,
+      "sha256": "37f04ffc6063359438f61d6d25acabba0a35dc162de19b0c2b3a8aed8281195f",
+      "sample_count": 152000,
+      "channel_count": 8,
+      "sampling_rate_hz": 1000,
+      "trials": [
+        {
+          "label": 1,
+          "source_trial": 1,
+          "source_repetition": 1,
+          "start_sample": 2000,
+          "end_sample_exclusive": 5000,
+          "source_start_sample": 2000,
+          "source_end_sample_exclusive": 5000
+        },
+        {
+          "label": 2,
+          "source_trial": 2,
+          "source_repetition": 1,
+          "start_sample": 7000,
+          "end_sample_exclusive": 10000,
+          "source_start_sample": 7000,
+          "source_end_sample_exclusive": 10000
+        },
+        {
+          "label": 3,
+          "source_trial": 3,
+          "source_repetition": 1,
+          "start_sample": 12000,
+          "end_sample_exclusive": 15000,
+          "source_start_sample": 12000,
+          "source_end_sample_exclusive": 15000
+        },
+        {
+          "label": 4,
+          "source_trial": 4,
+          "source_repetition": 1,
+          "start_sample": 17000,
+          "end_sample_exclusive": 20000,
+          "source_start_sample": 17000,
+          "source_end_sample_exclusive": 20000
+        },
+        {
+          "label": 5,
+          "source_trial": 5,
+          "source_repetition": 1,
+          "start_sample": 22000,
+          "end_sample_exclusive": 25000,
+          "source_start_sample": 22000,
+          "source_end_sample_exclusive": 25000
+        },
+        {
+          "label": 6,
+          "source_trial": 6,
+          "source_repetition": 1,
+          "start_sample": 27000,
+          "end_sample_exclusive": 30000,
+          "source_start_sample": 27000,
+          "source_end_sample_exclusive": 30000
+        },
+        {
+          "label": 1,
+          "source_trial": 7,
+          "source_repetition": 2,
+          "start_sample": 32000,
+          "end_sample_exclusive": 35000,
+          "source_start_sample": 32000,
+          "source_end_sample_exclusive": 35000
+        },
+        {
+          "label": 2,
+          "source_trial": 8,
+          "source_repetition": 2,
+          "start_sample": 37000,
+          "end_sample_exclusive": 40000,
+          "source_start_sample": 37000,
+          "source_end_sample_exclusive": 40000
+        },
+        {
+          "label": 3,
+          "source_trial": 9,
+          "source_repetition": 2,
+          "start_sample": 42000,
+          "end_sample_exclusive": 45000,
+          "source_start_sample": 42000,
+          "source_end_sample_exclusive": 45000
+        },
+        {
+          "label": 4,
+          "source_trial": 10,
+          "source_repetition": 2,
+          "start_sample": 47000,
+          "end_sample_exclusive": 50000,
+          "source_start_sample": 47000,
+          "source_end_sample_exclusive": 50000
+        },
+        {
+          "label": 5,
+          "source_trial": 11,
+          "source_repetition": 2,
+          "start_sample": 52000,
+          "end_sample_exclusive": 55000,
+          "source_start_sample": 52000,
+          "source_end_sample_exclusive": 55000
+        },
+        {
+          "label": 6,
+          "source_trial": 12,
+          "source_repetition": 2,
+          "start_sample": 57000,
+          "end_sample_exclusive": 60000,
+          "source_start_sample": 57000,
+          "source_end_sample_exclusive": 60000
+        },
+        {
+          "label": 1,
+          "source_trial": 13,
+          "source_repetition": 3,
+          "start_sample": 62000,
+          "end_sample_exclusive": 65000,
+          "source_start_sample": 62000,
+          "source_end_sample_exclusive": 65000
+        },
+        {
+          "label": 2,
+          "source_trial": 14,
+          "source_repetition": 3,
+          "start_sample": 67000,
+          "end_sample_exclusive": 70000,
+          "source_start_sample": 67000,
+          "source_end_sample_exclusive": 70000
+        },
+        {
+          "label": 3,
+          "source_trial": 15,
+          "source_repetition": 3,
+          "start_sample": 72000,
+          "end_sample_exclusive": 75000,
+          "source_start_sample": 72000,
+          "source_end_sample_exclusive": 75000
+        },
+        {
+          "label": 4,
+          "source_trial": 16,
+          "source_repetition": 3,
+          "start_sample": 77000,
+          "end_sample_exclusive": 80000,
+          "source_start_sample": 77000,
+          "source_end_sample_exclusive": 80000
+        },
+        {
+          "label": 5,
+          "source_trial": 17,
+          "source_repetition": 3,
+          "start_sample": 82000,
+          "end_sample_exclusive": 85000,
+          "source_start_sample": 82000,
+          "source_end_sample_exclusive": 85000
+        },
+        {
+          "label": 6,
+          "source_trial": 18,
+          "source_repetition": 3,
+          "start_sample": 87000,
+          "end_sample_exclusive": 90000,
+          "source_start_sample": 87000,
+          "source_end_sample_exclusive": 90000
+        },
+        {
+          "label": 1,
+          "source_trial": 19,
+          "source_repetition": 4,
+          "start_sample": 92000,
+          "end_sample_exclusive": 95000,
+          "source_start_sample": 92000,
+          "source_end_sample_exclusive": 95000
+        },
+        {
+          "label": 2,
+          "source_trial": 20,
+          "source_repetition": 4,
+          "start_sample": 97000,
+          "end_sample_exclusive": 100000,
+          "source_start_sample": 97000,
+          "source_end_sample_exclusive": 100000
+        },
+        {
+          "label": 3,
+          "source_trial": 21,
+          "source_repetition": 4,
+          "start_sample": 102000,
+          "end_sample_exclusive": 105000,
+          "source_start_sample": 102000,
+          "source_end_sample_exclusive": 105000
+        },
+        {
+          "label": 4,
+          "source_trial": 22,
+          "source_repetition": 4,
+          "start_sample": 107000,
+          "end_sample_exclusive": 110000,
+          "source_start_sample": 107000,
+          "source_end_sample_exclusive": 110000
+        },
+        {
+          "label": 5,
+          "source_trial": 23,
+          "source_repetition": 4,
+          "start_sample": 112000,
+          "end_sample_exclusive": 115000,
+          "source_start_sample": 112000,
+          "source_end_sample_exclusive": 115000
+        },
+        {
+          "label": 6,
+          "source_trial": 24,
+          "source_repetition": 4,
+          "start_sample": 117000,
+          "end_sample_exclusive": 120000,
+          "source_start_sample": 117000,
+          "source_end_sample_exclusive": 120000
+        },
+        {
+          "label": 1,
+          "source_trial": 25,
+          "source_repetition": 5,
+          "start_sample": 122000,
+          "end_sample_exclusive": 125000,
+          "source_start_sample": 122000,
+          "source_end_sample_exclusive": 125000
+        },
+        {
+          "label": 2,
+          "source_trial": 26,
+          "source_repetition": 5,
+          "start_sample": 127000,
+          "end_sample_exclusive": 130000,
+          "source_start_sample": 127000,
+          "source_end_sample_exclusive": 130000
+        },
+        {
+          "label": 3,
+          "source_trial": 27,
+          "source_repetition": 5,
+          "start_sample": 132000,
+          "end_sample_exclusive": 135000,
+          "source_start_sample": 132000,
+          "source_end_sample_exclusive": 135000
+        },
+        {
+          "label": 4,
+          "source_trial": 28,
+          "source_repetition": 5,
+          "start_sample": 137000,
+          "end_sample_exclusive": 140000,
+          "source_start_sample": 137000,
+          "source_end_sample_exclusive": 140000
+        },
+        {
+          "label": 5,
+          "source_trial": 29,
+          "source_repetition": 5,
+          "start_sample": 142000,
+          "end_sample_exclusive": 145000,
+          "source_start_sample": 142000,
+          "source_end_sample_exclusive": 145000
+        },
+        {
+          "label": 6,
+          "source_trial": 30,
+          "source_repetition": 5,
+          "start_sample": 147000,
+          "end_sample_exclusive": 150000,
+          "source_start_sample": 147000,
+          "source_end_sample_exclusive": 150000
+        }
+      ],
+      "role_in_repository_grouping": "evaluation grouping"
+    },
+    "02_additional_recordings_84/session_03.npz": {
+      "source_file": "session_02.npz",
+      "source_sha256": "c47177f386907b0cd5c427577392b4098a0ba2fcc08154c802d3647c74b71468",
+      "source_slice_start": 32000,
+      "source_slice_end_exclusive": 152000,
+      "sha256": "f0ee1a38045e27f80168e8e625de67af14ec1b1e708e58a64316c082f288faad",
+      "sample_count": 120000,
+      "channel_count": 8,
+      "sampling_rate_hz": 1000,
+      "trials": [
+        {
+          "label": 1,
+          "source_trial": 7,
+          "source_repetition": 2,
+          "start_sample": 0,
+          "end_sample_exclusive": 3000,
+          "source_start_sample": 32000,
+          "source_end_sample_exclusive": 35000
+        },
+        {
+          "label": 2,
+          "source_trial": 8,
+          "source_repetition": 2,
+          "start_sample": 5000,
+          "end_sample_exclusive": 8000,
+          "source_start_sample": 37000,
+          "source_end_sample_exclusive": 40000
+        },
+        {
+          "label": 3,
+          "source_trial": 9,
+          "source_repetition": 2,
+          "start_sample": 10000,
+          "end_sample_exclusive": 13000,
+          "source_start_sample": 42000,
+          "source_end_sample_exclusive": 45000
+        },
+        {
+          "label": 4,
+          "source_trial": 10,
+          "source_repetition": 2,
+          "start_sample": 15000,
+          "end_sample_exclusive": 18000,
+          "source_start_sample": 47000,
+          "source_end_sample_exclusive": 50000
+        },
+        {
+          "label": 5,
+          "source_trial": 11,
+          "source_repetition": 2,
+          "start_sample": 20000,
+          "end_sample_exclusive": 23000,
+          "source_start_sample": 52000,
+          "source_end_sample_exclusive": 55000
+        },
+        {
+          "label": 6,
+          "source_trial": 12,
+          "source_repetition": 2,
+          "start_sample": 25000,
+          "end_sample_exclusive": 28000,
+          "source_start_sample": 57000,
+          "source_end_sample_exclusive": 60000
+        },
+        {
+          "label": 1,
+          "source_trial": 13,
+          "source_repetition": 3,
+          "start_sample": 30000,
+          "end_sample_exclusive": 33000,
+          "source_start_sample": 62000,
+          "source_end_sample_exclusive": 65000
+        },
+        {
+          "label": 2,
+          "source_trial": 14,
+          "source_repetition": 3,
+          "start_sample": 35000,
+          "end_sample_exclusive": 38000,
+          "source_start_sample": 67000,
+          "source_end_sample_exclusive": 70000
+        },
+        {
+          "label": 3,
+          "source_trial": 15,
+          "source_repetition": 3,
+          "start_sample": 40000,
+          "end_sample_exclusive": 43000,
+          "source_start_sample": 72000,
+          "source_end_sample_exclusive": 75000
+        },
+        {
+          "label": 4,
+          "source_trial": 16,
+          "source_repetition": 3,
+          "start_sample": 45000,
+          "end_sample_exclusive": 48000,
+          "source_start_sample": 77000,
+          "source_end_sample_exclusive": 80000
+        },
+        {
+          "label": 5,
+          "source_trial": 17,
+          "source_repetition": 3,
+          "start_sample": 50000,
+          "end_sample_exclusive": 53000,
+          "source_start_sample": 82000,
+          "source_end_sample_exclusive": 85000
+        },
+        {
+          "label": 6,
+          "source_trial": 18,
+          "source_repetition": 3,
+          "start_sample": 55000,
+          "end_sample_exclusive": 58000,
+          "source_start_sample": 87000,
+          "source_end_sample_exclusive": 90000
+        },
+        {
+          "label": 1,
+          "source_trial": 19,
+          "source_repetition": 4,
+          "start_sample": 60000,
+          "end_sample_exclusive": 63000,
+          "source_start_sample": 92000,
+          "source_end_sample_exclusive": 95000
+        },
+        {
+          "label": 2,
+          "source_trial": 20,
+          "source_repetition": 4,
+          "start_sample": 65000,
+          "end_sample_exclusive": 68000,
+          "source_start_sample": 97000,
+          "source_end_sample_exclusive": 100000
+        },
+        {
+          "label": 3,
+          "source_trial": 21,
+          "source_repetition": 4,
+          "start_sample": 70000,
+          "end_sample_exclusive": 73000,
+          "source_start_sample": 102000,
+          "source_end_sample_exclusive": 105000
+        },
+        {
+          "label": 4,
+          "source_trial": 22,
+          "source_repetition": 4,
+          "start_sample": 75000,
+          "end_sample_exclusive": 78000,
+          "source_start_sample": 107000,
+          "source_end_sample_exclusive": 110000
+        },
+        {
+          "label": 5,
+          "source_trial": 23,
+          "source_repetition": 4,
+          "start_sample": 80000,
+          "end_sample_exclusive": 83000,
+          "source_start_sample": 112000,
+          "source_end_sample_exclusive": 115000
+        },
+        {
+          "label": 6,
+          "source_trial": 24,
+          "source_repetition": 4,
+          "start_sample": 85000,
+          "end_sample_exclusive": 88000,
+          "source_start_sample": 117000,
+          "source_end_sample_exclusive": 120000
+        },
+        {
+          "label": 1,
+          "source_trial": 25,
+          "source_repetition": 5,
+          "start_sample": 90000,
+          "end_sample_exclusive": 93000,
+          "source_start_sample": 122000,
+          "source_end_sample_exclusive": 125000
+        },
+        {
+          "label": 2,
+          "source_trial": 26,
+          "source_repetition": 5,
+          "start_sample": 95000,
+          "end_sample_exclusive": 98000,
+          "source_start_sample": 127000,
+          "source_end_sample_exclusive": 130000
+        },
+        {
+          "label": 3,
+          "source_trial": 27,
+          "source_repetition": 5,
+          "start_sample": 100000,
+          "end_sample_exclusive": 103000,
+          "source_start_sample": 132000,
+          "source_end_sample_exclusive": 135000
+        },
+        {
+          "label": 4,
+          "source_trial": 28,
+          "source_repetition": 5,
+          "start_sample": 105000,
+          "end_sample_exclusive": 108000,
+          "source_start_sample": 137000,
+          "source_end_sample_exclusive": 140000
+        },
+        {
+          "label": 5,
+          "source_trial": 29,
+          "source_repetition": 5,
+          "start_sample": 110000,
+          "end_sample_exclusive": 113000,
+          "source_start_sample": 142000,
+          "source_end_sample_exclusive": 145000
+        },
+        {
+          "label": 6,
+          "source_trial": 30,
+          "source_repetition": 5,
+          "start_sample": 115000,
+          "end_sample_exclusive": 118000,
+          "source_start_sample": 147000,
+          "source_end_sample_exclusive": 150000
+        }
+      ],
+      "role_in_repository_grouping": "reserve recordings"
+    },
+    "02_additional_recordings_84/session_04.npz": {
+      "source_file": "session_03.npz",
+      "source_sha256": "e9dbb0da98b37b159eb8c30c2831c2283f3d69f16668442a27209c7528c7b053",
+      "source_slice_start": 0,
+      "source_slice_end_exclusive": 302000,
+      "sha256": "e9dbb0da98b37b159eb8c30c2831c2283f3d69f16668442a27209c7528c7b053",
+      "sample_count": 302000,
+      "channel_count": 8,
+      "sampling_rate_hz": 1000,
+      "trials": [
+        {
+          "label": 1,
+          "source_trial": 1,
+          "source_repetition": 1,
+          "start_sample": 2000,
+          "end_sample_exclusive": 5000,
+          "source_start_sample": 2000,
+          "source_end_sample_exclusive": 5000
+        },
+        {
+          "label": 2,
+          "source_trial": 2,
+          "source_repetition": 1,
+          "start_sample": 7000,
+          "end_sample_exclusive": 10000,
+          "source_start_sample": 7000,
+          "source_end_sample_exclusive": 10000
+        },
+        {
+          "label": 3,
+          "source_trial": 3,
+          "source_repetition": 1,
+          "start_sample": 12000,
+          "end_sample_exclusive": 15000,
+          "source_start_sample": 12000,
+          "source_end_sample_exclusive": 15000
+        },
+        {
+          "label": 4,
+          "source_trial": 4,
+          "source_repetition": 1,
+          "start_sample": 17000,
+          "end_sample_exclusive": 20000,
+          "source_start_sample": 17000,
+          "source_end_sample_exclusive": 20000
+        },
+        {
+          "label": 5,
+          "source_trial": 5,
+          "source_repetition": 1,
+          "start_sample": 22000,
+          "end_sample_exclusive": 25000,
+          "source_start_sample": 22000,
+          "source_end_sample_exclusive": 25000
+        },
+        {
+          "label": 6,
+          "source_trial": 6,
+          "source_repetition": 1,
+          "start_sample": 27000,
+          "end_sample_exclusive": 30000,
+          "source_start_sample": 27000,
+          "source_end_sample_exclusive": 30000
+        },
+        {
+          "label": 1,
+          "source_trial": 7,
+          "source_repetition": 2,
+          "start_sample": 32000,
+          "end_sample_exclusive": 35000,
+          "source_start_sample": 32000,
+          "source_end_sample_exclusive": 35000
+        },
+        {
+          "label": 2,
+          "source_trial": 8,
+          "source_repetition": 2,
+          "start_sample": 37000,
+          "end_sample_exclusive": 40000,
+          "source_start_sample": 37000,
+          "source_end_sample_exclusive": 40000
+        },
+        {
+          "label": 3,
+          "source_trial": 9,
+          "source_repetition": 2,
+          "start_sample": 42000,
+          "end_sample_exclusive": 45000,
+          "source_start_sample": 42000,
+          "source_end_sample_exclusive": 45000
+        },
+        {
+          "label": 4,
+          "source_trial": 10,
+          "source_repetition": 2,
+          "start_sample": 47000,
+          "end_sample_exclusive": 50000,
+          "source_start_sample": 47000,
+          "source_end_sample_exclusive": 50000
+        },
+        {
+          "label": 5,
+          "source_trial": 11,
+          "source_repetition": 2,
+          "start_sample": 52000,
+          "end_sample_exclusive": 55000,
+          "source_start_sample": 52000,
+          "source_end_sample_exclusive": 55000
+        },
+        {
+          "label": 6,
+          "source_trial": 12,
+          "source_repetition": 2,
+          "start_sample": 57000,
+          "end_sample_exclusive": 60000,
+          "source_start_sample": 57000,
+          "source_end_sample_exclusive": 60000
+        },
+        {
+          "label": 1,
+          "source_trial": 13,
+          "source_repetition": 3,
+          "start_sample": 62000,
+          "end_sample_exclusive": 65000,
+          "source_start_sample": 62000,
+          "source_end_sample_exclusive": 65000
+        },
+        {
+          "label": 2,
+          "source_trial": 14,
+          "source_repetition": 3,
+          "start_sample": 67000,
+          "end_sample_exclusive": 70000,
+          "source_start_sample": 67000,
+          "source_end_sample_exclusive": 70000
+        },
+        {
+          "label": 3,
+          "source_trial": 15,
+          "source_repetition": 3,
+          "start_sample": 72000,
+          "end_sample_exclusive": 75000,
+          "source_start_sample": 72000,
+          "source_end_sample_exclusive": 75000
+        },
+        {
+          "label": 4,
+          "source_trial": 16,
+          "source_repetition": 3,
+          "start_sample": 77000,
+          "end_sample_exclusive": 80000,
+          "source_start_sample": 77000,
+          "source_end_sample_exclusive": 80000
+        },
+        {
+          "label": 5,
+          "source_trial": 17,
+          "source_repetition": 3,
+          "start_sample": 82000,
+          "end_sample_exclusive": 85000,
+          "source_start_sample": 82000,
+          "source_end_sample_exclusive": 85000
+        },
+        {
+          "label": 6,
+          "source_trial": 18,
+          "source_repetition": 3,
+          "start_sample": 87000,
+          "end_sample_exclusive": 90000,
+          "source_start_sample": 87000,
+          "source_end_sample_exclusive": 90000
+        },
+        {
+          "label": 1,
+          "source_trial": 19,
+          "source_repetition": 4,
+          "start_sample": 92000,
+          "end_sample_exclusive": 95000,
+          "source_start_sample": 92000,
+          "source_end_sample_exclusive": 95000
+        },
+        {
+          "label": 2,
+          "source_trial": 20,
+          "source_repetition": 4,
+          "start_sample": 97000,
+          "end_sample_exclusive": 100000,
+          "source_start_sample": 97000,
+          "source_end_sample_exclusive": 100000
+        },
+        {
+          "label": 3,
+          "source_trial": 21,
+          "source_repetition": 4,
+          "start_sample": 102000,
+          "end_sample_exclusive": 105000,
+          "source_start_sample": 102000,
+          "source_end_sample_exclusive": 105000
+        },
+        {
+          "label": 4,
+          "source_trial": 22,
+          "source_repetition": 4,
+          "start_sample": 107000,
+          "end_sample_exclusive": 110000,
+          "source_start_sample": 107000,
+          "source_end_sample_exclusive": 110000
+        },
+        {
+          "label": 5,
+          "source_trial": 23,
+          "source_repetition": 4,
+          "start_sample": 112000,
+          "end_sample_exclusive": 115000,
+          "source_start_sample": 112000,
+          "source_end_sample_exclusive": 115000
+        },
+        {
+          "label": 6,
+          "source_trial": 24,
+          "source_repetition": 4,
+          "start_sample": 117000,
+          "end_sample_exclusive": 120000,
+          "source_start_sample": 117000,
+          "source_end_sample_exclusive": 120000
+        },
+        {
+          "label": 1,
+          "source_trial": 25,
+          "source_repetition": 5,
+          "start_sample": 122000,
+          "end_sample_exclusive": 125000,
+          "source_start_sample": 122000,
+          "source_end_sample_exclusive": 125000
+        },
+        {
+          "label": 2,
+          "source_trial": 26,
+          "source_repetition": 5,
+          "start_sample": 127000,
+          "end_sample_exclusive": 130000,
+          "source_start_sample": 127000,
+          "source_end_sample_exclusive": 130000
+        },
+        {
+          "label": 3,
+          "source_trial": 27,
+          "source_repetition": 5,
+          "start_sample": 132000,
+          "end_sample_exclusive": 135000,
+          "source_start_sample": 132000,
+          "source_end_sample_exclusive": 135000
+        },
+        {
+          "label": 4,
+          "source_trial": 28,
+          "source_repetition": 5,
+          "start_sample": 137000,
+          "end_sample_exclusive": 140000,
+          "source_start_sample": 137000,
+          "source_end_sample_exclusive": 140000
+        },
+        {
+          "label": 5,
+          "source_trial": 29,
+          "source_repetition": 5,
+          "start_sample": 142000,
+          "end_sample_exclusive": 145000,
+          "source_start_sample": 142000,
+          "source_end_sample_exclusive": 145000
+        },
+        {
+          "label": 6,
+          "source_trial": 30,
+          "source_repetition": 5,
+          "start_sample": 147000,
+          "end_sample_exclusive": 150000,
+          "source_start_sample": 147000,
+          "source_end_sample_exclusive": 150000
+        },
+        {
+          "label": 1,
+          "source_trial": 31,
+          "source_repetition": 6,
+          "start_sample": 152000,
+          "end_sample_exclusive": 155000,
+          "source_start_sample": 152000,
+          "source_end_sample_exclusive": 155000
+        },
+        {
+          "label": 2,
+          "source_trial": 32,
+          "source_repetition": 6,
+          "start_sample": 157000,
+          "end_sample_exclusive": 160000,
+          "source_start_sample": 157000,
+          "source_end_sample_exclusive": 160000
+        },
+        {
+          "label": 3,
+          "source_trial": 33,
+          "source_repetition": 6,
+          "start_sample": 162000,
+          "end_sample_exclusive": 165000,
+          "source_start_sample": 162000,
+          "source_end_sample_exclusive": 165000
+        },
+        {
+          "label": 4,
+          "source_trial": 34,
+          "source_repetition": 6,
+          "start_sample": 167000,
+          "end_sample_exclusive": 170000,
+          "source_start_sample": 167000,
+          "source_end_sample_exclusive": 170000
+        },
+        {
+          "label": 5,
+          "source_trial": 35,
+          "source_repetition": 6,
+          "start_sample": 172000,
+          "end_sample_exclusive": 175000,
+          "source_start_sample": 172000,
+          "source_end_sample_exclusive": 175000
+        },
+        {
+          "label": 6,
+          "source_trial": 36,
+          "source_repetition": 6,
+          "start_sample": 177000,
+          "end_sample_exclusive": 180000,
+          "source_start_sample": 177000,
+          "source_end_sample_exclusive": 180000
+        },
+        {
+          "label": 1,
+          "source_trial": 37,
+          "source_repetition": 7,
+          "start_sample": 182000,
+          "end_sample_exclusive": 185000,
+          "source_start_sample": 182000,
+          "source_end_sample_exclusive": 185000
+        },
+        {
+          "label": 2,
+          "source_trial": 38,
+          "source_repetition": 7,
+          "start_sample": 187000,
+          "end_sample_exclusive": 190000,
+          "source_start_sample": 187000,
+          "source_end_sample_exclusive": 190000
+        },
+        {
+          "label": 3,
+          "source_trial": 39,
+          "source_repetition": 7,
+          "start_sample": 192000,
+          "end_sample_exclusive": 195000,
+          "source_start_sample": 192000,
+          "source_end_sample_exclusive": 195000
+        },
+        {
+          "label": 4,
+          "source_trial": 40,
+          "source_repetition": 7,
+          "start_sample": 197000,
+          "end_sample_exclusive": 200000,
+          "source_start_sample": 197000,
+          "source_end_sample_exclusive": 200000
+        },
+        {
+          "label": 5,
+          "source_trial": 41,
+          "source_repetition": 7,
+          "start_sample": 202000,
+          "end_sample_exclusive": 205000,
+          "source_start_sample": 202000,
+          "source_end_sample_exclusive": 205000
+        },
+        {
+          "label": 6,
+          "source_trial": 42,
+          "source_repetition": 7,
+          "start_sample": 207000,
+          "end_sample_exclusive": 210000,
+          "source_start_sample": 207000,
+          "source_end_sample_exclusive": 210000
+        },
+        {
+          "label": 1,
+          "source_trial": 43,
+          "source_repetition": 8,
+          "start_sample": 212000,
+          "end_sample_exclusive": 215000,
+          "source_start_sample": 212000,
+          "source_end_sample_exclusive": 215000
+        },
+        {
+          "label": 2,
+          "source_trial": 44,
+          "source_repetition": 8,
+          "start_sample": 217000,
+          "end_sample_exclusive": 220000,
+          "source_start_sample": 217000,
+          "source_end_sample_exclusive": 220000
+        },
+        {
+          "label": 3,
+          "source_trial": 45,
+          "source_repetition": 8,
+          "start_sample": 222000,
+          "end_sample_exclusive": 225000,
+          "source_start_sample": 222000,
+          "source_end_sample_exclusive": 225000
+        },
+        {
+          "label": 4,
+          "source_trial": 46,
+          "source_repetition": 8,
+          "start_sample": 227000,
+          "end_sample_exclusive": 230000,
+          "source_start_sample": 227000,
+          "source_end_sample_exclusive": 230000
+        },
+        {
+          "label": 5,
+          "source_trial": 47,
+          "source_repetition": 8,
+          "start_sample": 232000,
+          "end_sample_exclusive": 235000,
+          "source_start_sample": 232000,
+          "source_end_sample_exclusive": 235000
+        },
+        {
+          "label": 6,
+          "source_trial": 48,
+          "source_repetition": 8,
+          "start_sample": 237000,
+          "end_sample_exclusive": 240000,
+          "source_start_sample": 237000,
+          "source_end_sample_exclusive": 240000
+        },
+        {
+          "label": 1,
+          "source_trial": 49,
+          "source_repetition": 9,
+          "start_sample": 242000,
+          "end_sample_exclusive": 245000,
+          "source_start_sample": 242000,
+          "source_end_sample_exclusive": 245000
+        },
+        {
+          "label": 2,
+          "source_trial": 50,
+          "source_repetition": 9,
+          "start_sample": 247000,
+          "end_sample_exclusive": 250000,
+          "source_start_sample": 247000,
+          "source_end_sample_exclusive": 250000
+        },
+        {
+          "label": 3,
+          "source_trial": 51,
+          "source_repetition": 9,
+          "start_sample": 252000,
+          "end_sample_exclusive": 255000,
+          "source_start_sample": 252000,
+          "source_end_sample_exclusive": 255000
+        },
+        {
+          "label": 4,
+          "source_trial": 52,
+          "source_repetition": 9,
+          "start_sample": 257000,
+          "end_sample_exclusive": 260000,
+          "source_start_sample": 257000,
+          "source_end_sample_exclusive": 260000
+        },
+        {
+          "label": 5,
+          "source_trial": 53,
+          "source_repetition": 9,
+          "start_sample": 262000,
+          "end_sample_exclusive": 265000,
+          "source_start_sample": 262000,
+          "source_end_sample_exclusive": 265000
+        },
+        {
+          "label": 6,
+          "source_trial": 54,
+          "source_repetition": 9,
+          "start_sample": 267000,
+          "end_sample_exclusive": 270000,
+          "source_start_sample": 267000,
+          "source_end_sample_exclusive": 270000
+        },
+        {
+          "label": 1,
+          "source_trial": 55,
+          "source_repetition": 10,
+          "start_sample": 272000,
+          "end_sample_exclusive": 275000,
+          "source_start_sample": 272000,
+          "source_end_sample_exclusive": 275000
+        },
+        {
+          "label": 2,
+          "source_trial": 56,
+          "source_repetition": 10,
+          "start_sample": 277000,
+          "end_sample_exclusive": 280000,
+          "source_start_sample": 277000,
+          "source_end_sample_exclusive": 280000
+        },
+        {
+          "label": 3,
+          "source_trial": 57,
+          "source_repetition": 10,
+          "start_sample": 282000,
+          "end_sample_exclusive": 285000,
+          "source_start_sample": 282000,
+          "source_end_sample_exclusive": 285000
+        },
+        {
+          "label": 4,
+          "source_trial": 58,
+          "source_repetition": 10,
+          "start_sample": 287000,
+          "end_sample_exclusive": 290000,
+          "source_start_sample": 287000,
+          "source_end_sample_exclusive": 290000
+        },
+        {
+          "label": 5,
+          "source_trial": 59,
+          "source_repetition": 10,
+          "start_sample": 292000,
+          "end_sample_exclusive": 295000,
+          "source_start_sample": 292000,
+          "source_end_sample_exclusive": 295000
+        },
+        {
+          "label": 6,
+          "source_trial": 60,
+          "source_repetition": 10,
+          "start_sample": 297000,
+          "end_sample_exclusive": 300000,
+          "source_start_sample": 297000,
+          "source_end_sample_exclusive": 300000
+        }
+      ],
+      "role_in_repository_grouping": "reserve recordings"
+    }
+  },
+  "grouping_basis": "Repository grouping reconstructed to reflect the Table 6 protocol. The study author identifies the recordings as source data from the experiment. The reported result was not recomputed from this grouping.",
+  "manuscript_reported_result": {
+    "table": 6,
+    "correct": 29,
+    "total": 30,
+    "accuracy_percent_rounded": 96.67
+  }
+}
