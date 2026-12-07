@@ -24,3 +24,4 @@ trials.json lists the requested grouping, both local and source trial boundaries
 
 
 The public NinaPro datasets are not included; see the official [NinaPro dataset index](https://ninapro.hevs.ch/index.html).
+The original jujube photographs are provided as supplementary material for the vision component of the study. They are packaged separately from the self-collected sEMG recordings and can be downloaded as a ZIP archive from the **Releases** section of this repository.
